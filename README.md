@@ -30,7 +30,7 @@
 | 原始目录 | `Python/21OperatingSystemAlgorithms` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonOperatingSystemAlgorithms`](https://github.com/YuZhangWang/PythonOperatingSystemAlgorithms) |
-| 配套博客 | [Operating System Algorithms](https://yuzhang.wang/project-python-operating-system-algorithms/) |
+| 配套博客 | [Operating System Algorithms](https://yuzhang.wang/307-python-operating-system-algorithms/) |
 
 ## 目录结构
 
@@ -145,7 +145,7 @@ class ProcessControlBlock:
 
 ## 相关文章
 
-- 博客文章：[Operating System Algorithms](https://yuzhang.wang/project-python-operating-system-algorithms/)
+- 博客文章：[Operating System Algorithms](https://yuzhang.wang/307-python-operating-system-algorithms/)
 - GitHub 仓库：[PythonOperatingSystemAlgorithms](https://github.com/YuZhangWang/PythonOperatingSystemAlgorithms)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
